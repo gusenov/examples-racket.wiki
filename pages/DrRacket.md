@@ -49,3 +49,9 @@ definitions area is where your program lives—it’s the file that you save—w
 ---
 
 In the same way that definitions can be evaluated in the interactions area, expressions can be included in the definitions area. When a program is run, expression results from the definition area are shown in the interaction area. 
+
+## [Modules](https://docs.racket-lang.org/quick/index.html#(part._.Modules))
+
+Some collections of modules are distributed as *packages*. Packages can be installed using the **Install Package...** menu item in DrRacket’s **File** menu, or they can be installed using the ```raco pkg``` command-line tool. For example, installing the ```"avl"``` package makes the avl module available.
+
+Packages can be registered at https://pkgs.racket-lang.org/, or they can be installed directly from a Git repository, web site, file, or directory. See [Package Management in Racket](https://docs.racket-lang.org/pkg/index.html) for more information about packages.
